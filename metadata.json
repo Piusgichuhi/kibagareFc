@@ -1,0 +1,6 @@
+{
+  "name": "Kibagare Slums Football Club",
+  "description": "The official website for Kibagare Slums Football Club, bringing community, football, and hope to girls and boys in Nairobi's Kibagare neighborhood.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
