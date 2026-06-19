@@ -1,8 +1,338 @@
+# ============================================
+# DEPENDENCIES
+# ============================================
 node_modules/
-build/
-dist/
-coverage/
-.DS_Store
-*.log
-.env*
+.pnp/
+.pnp.js
+.pnp.loader.mjs
+
+# ============================================
+# BUILD OUTPUTS
+# ============================================
+/dist/
+/build/
+/out/
+/.next/
+/.svelte-kit/
+/.nuxt/
+/.output/
+/.vercel/
+
+# ============================================
+# CACHE FILES
+# ============================================
+*.cache
+.parcel-cache/
+.vite/
+.turbo/
+.nx/
+.eslintcache
+.stylelintcache
+.prettiercache
+*.tsbuildinfo
+
+# ============================================
+# ENVIRONMENT VARIABLES
+# ============================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.staging.local
+.env.*.local
+.env*.local
 !.env.example
+
+# ============================================
+# OS FILES
+# ============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*.swn
+*.bak
+*.tmp
+*.temp
+
+# ============================================
+# LOGS
+# ============================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+vite-log.txt
+
+# ============================================
+# TESTING
+# ============================================
+/coverage/
+*.lcov
+.nyc_output/
+.cypress/
+cypress/videos/
+cypress/screenshots/
+playwright-report/
+test-results/
+__snapshots__/
+*.test.js.snap
+*.test.ts.snap
+
+# ============================================
+# CODE EDITORS & IDEs
+# ============================================
+# VS Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+*.code-workspace
+
+# IntelliJ / WebStorm / PhpStorm
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+
+# Vim
+*.vim
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+
+# ============================================
+# PACKAGE MANAGERS
+# ============================================
+# npm
+package-lock.json
+npm-shrinkwrap.json
+
+# yarn
+yarn.lock
+.yarn/
+.yarnrc
+.yarnrc.yml
+
+# pnpm
+pnpm-lock.yaml
+pnpm-workspace.yaml
+.pnpm-store/
+
+# bun
+bun.lockb
+
+# ============================================
+# GIT
+# ============================================
+*.orig
+*.merge
+*.rej
+.gitattributes
+.gitmodules
+
+# ============================================
+# MISC
+# ============================================
+*.tgz
+*.gz
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# ============================================
+# APPLICATION SPECIFIC
+# ============================================
+# Database
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+*.mdb
+*.accdb
+
+# Uploads / User files
+/uploads/
+/media/
+/images/
+/files/
+/static/uploads/
+/static/media/
+
+# Backup files
+*.backup
+*.old
+*.orig
+
+# ============================================
+# REACT / VITE SPECIFIC
+# ============================================
+# React
+.eslintcache
+*.module.css.d.ts
+*.module.scss.d.ts
+*.module.sass.d.ts
+
+# Vite
+.vite-ssg/
+.vite-ssr/
+
+# Next.js
+.next/
+out/
+.nx/
+.tsbuildinfo
+
+# ============================================
+# AWS / DEPLOYMENT
+# ============================================
+# Serverless
+.serverless/
+.serverless_plugins/
+
+# Terraform
+*.terraform
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# Kubernetes
+*.kubeconfig
+*.kubeconfig.*
+
+# ============================================
+# SECURITY
+# ============================================
+*.pem
+*.key
+*.crt
+*.csr
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.secret
+secrets/
+secrets.yaml
+secrets.yml
+credentials.json
+service-account.json
+.aws/
+.gcloud/
+.azure/
+
+# ============================================
+# DOCKER
+# ============================================
+docker-compose.override.yml
+docker-compose.*.yml
+Dockerfile.*.local
+.dockerignore
+.docker/
+
+# ============================================
+# LOCAL DEVELOPMENT
+# ============================================
+*.local
+*.dev
+*.staging
+*.test
+*.e2e
+*.spec
+*.snap
+
+# ============================================
+# PERFORMANCE & MONITORING
+# ============================================
+*.cpuprofile
+*.heapsnapshot
+*.heapdump
+*.trace
+*.perf
+
+# ============================================
+# DOCUMENTATION
+# ============================================
+docs/_build/
+docs/api/
+site/
+.gh-pages/
+
+# ============================================
+# ANALYTICS / TELEMETRY
+# ============================================
+.telemetry
+.next/telemetry
+.vite-telemetry
+
+# ============================================
+# TEMP FILES
+# ============================================
+tmp/
+temp/
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# ============================================
+# EXTERNAL MODULES
+# ============================================
+# If using TypeScript
+*.tsbuildinfo
+
+# If using webpack
+webpack-stats.json
+webpack-stats-*.json
+
+# ============================================
+# STORYBOOK
+# ============================================
+storybook-static/
+*.storybook/
+!.storybook/main.js
+!.storybook/preview.js
+
+# ============================================
+# I18N
+# ============================================
+/locales/*.json
+/locales/*.po
+/locales/*.mo
+
+# ============================================
+# PROJECT SPECIFIC
+# ============================================
+# Kibagare Slums FC specific
+matches-backup.json
+matches-export.json
+players-export.json
+team-data-backup.json
+
+# ============================================
+# VERSION CONTROL
+# ============================================
+*.versions
+*.version
+VERSION
+CHANGELOG.md.local
+.env
